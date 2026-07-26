@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="药知新语——药理学全场景科创与转化服务生态平台">
+  <title>药知新语｜药理学全场景科创与转化服务生态平台</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="返回首页">
+      <span class="brand-mark">药</span>
+      <span><strong>药知新语</strong><small>药理学全场景科创与转化服务生态平台</small></span>
+    </a>
+    <nav id="nav">
+      <a class="active" href="#home">首页</a><a href="#medicine">智慧药库</a><a href="#collab">校企协作</a><a href="#videos">科普课堂</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-btn" id="historyBtn" title="搜索记录">◷</button>
+      <button class="login-btn" id="loginBtn">登录 / 注册</button>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero page-section">
+      <div class="hero-orb orb-one"></div><div class="hero-orb orb-two"></div>
+      <div class="hero-copy">
+        <span class="eyebrow">PHARMACOLOGY · INNOVATION · TRANSLATION</span>
+        <h1>让每一次用药，<br><em>都有知识作答。</em></h1>
+        <p>连接公众、学生、高校与药企，用可信知识服务安全用药，用真实课题推动科研成果转化。</p>
+        <div class="smart-search">
+          <div class="search-tabs"><button class="active" data-mode="symptom">按症状查询</button><button data-mode="drug">按药品查询</button></div>
+          <div class="search-row"><span>⌕</span><input id="heroSearch" placeholder="请描述症状，如：发热、头痛、咳嗽…"><button id="heroSearchBtn">智能检索</button></div>
+          <div class="quick-tags"><span>热门：</span><button>布洛芬</button><button>阿莫西林</button><button>感冒</button><button>胃痛</button></div>
+        </div>
+        <p class="safety-note">ⓘ 查询结果仅供健康科普参考，不能替代医生诊断或处方。</p>
+      </div>
+      <div class="hero-visual" aria-hidden="true">
+        <div class="molecule"><i></i><i></i><i></i><i></i><b>Rx</b></div>
+        <div class="float-card card-a"><span>✓</span><div><b>相互作用核验</b><small>降低联合用药风险</small></div></div>
+        <div class="float-card card-b"><span>12k+</span><div><b>药品知识条目</b><small>结构化专业信息</small></div></div>
+      </div>
+    </section>
+
+    <section class="trust-strip">
+      <div><b>12,680</b><span>药品知识条目</span></div><div><b>286</b><span>合作高校与企业</span></div><div><b>1,920</b><span>科研悬赏任务</span></div><div><b>98.6%</b><span>内容审核覆盖率</span></div>
+    </section>
+
+    <section class="features page-section">
+      <div class="section-heading"><span>核心服务</span><h2>从知识获取，到创新转化</h2><p>围绕药理学学习、研究和应用，构建完整服务链路。</p></div>
+      <div class="feature-grid">
+        <article class="feature-card green"><div class="feature-icon">⌕</div><span>01 · 智慧用药</span><h3>症状与药品智能检索</h3><p>查询药物成分、适应症、用法提示、禁忌人群与常见药物相互作用。</p><button data-jump="medicine">进入智慧药库 →</button></article>
+        <article class="feature-card blue"><div class="feature-icon">⚗</div><span>02 · 产学研协同</span><h3>真实课题，真实创新</h3><p>企业发布实验与研究悬赏，学生组队参与，成果审核后获得奖金与实践证明。</p><button data-jump="collab">浏览科研任务 →</button></article>
+        <article class="feature-card orange"><div class="feature-icon">▷</div><span>03 · 药学科普</span><h3>把专业知识讲明白</h3><p>通过短视频、微课与专题内容，让复杂的药理知识变得准确、直观、易懂。</p><button data-jump="videos">观看科普视频 →</button></article>
+      </div>
+    </section>
+
+    <section id="medicine" class="medicine page-section">
+      <div class="section-heading left"><span>智慧药库</span><h2>药品信息，一站查清</h2><p>支持名称、成分与症状关键词搜索，并可核验两种药物的常见相互作用。</p></div>
+      <div class="medicine-layout">
+        <aside class="filter-panel">
+          <label>检索药品</label><div class="mini-search"><input id="drugSearch" placeholder="药名 / 成分 / 症状"><button id="drugSearchBtn">搜索</button></div>
+          <label>药品分类</label><div id="categoryFilters" class="filter-list"></div>
+          <div class="interaction-box"><b>联合用药核验</b><p>选择两种药品，快速查看常见相互作用提示。</p><select id="drugA"></select><select id="drugB"></select><button id="checkInteraction">开始核验</button></div>
+        </aside>
+        <div><div class="result-toolbar"><b id="resultCount">药品结果</b><span>数据为原型演示，实际使用需接入权威数据库</span></div><div id="drugGrid" class="drug-grid"></div></div>
+      </div>
+    </section>
+
+    <section id="collab" class="collab page-section">
+      <div class="section-heading left light"><span>校企协作</span><h2>让青年科研力量，被真实需求看见</h2><p>从企业课题发布、学生报名、报告提交到成果验收，形成透明的科研协作闭环。</p></div>
+      <div class="role-switch"><button class="active" data-role="student">我是学生</button><button data-role="company">我是企业</button></div>
+      <div id="taskGrid" class="task-grid"></div>
+      <button class="outline-btn" id="moreTasks">查看更多科研任务</button>
+    </section>
+
+    <section id="videos" class="videos page-section">
+      <div class="section-heading"><span>药学科普课堂</span><h2>三分钟，读懂一个药理知识</h2><p>内容涵盖安全用药、药理机制、实验技能与医药法规。</p></div>
+      <div class="video-tabs" id="videoTabs"><button class="active" data-cat="全部">全部</button><button data-cat="安全用药">安全用药</button><button data-cat="药理机制">药理机制</button><button data-cat="实验技能">实验技能</button><button data-cat="法律法规">法律法规</button></div>
+      <div id="videoGrid" class="video-grid"></div>
+    </section>
+
+    <section class="legal page-section">
+      <div><span>合规与责任</span><h2>专业有边界，服务有原则</h2><p>平台展示的药品、症状及相互作用信息用于科学普及和辅助检索，不构成诊断、处方或个体化治疗建议。处方药须凭执业医师处方购买和使用；如有急重症或持续不适，请立即就医。</p></div>
+      <div class="legal-grid"><article><b>⚖ 内容合规</b><p>遵循《药品管理法》《广告法》《个人信息保护法》等相关要求。</p></article><article><b>▣ 隐私保护</b><p>搜索历史默认仅保存在当前浏览器，可由用户随时清除。</p></article><article><b>✓ 专业审核</b><p>正式上线前应由药师、医师及法务人员进行多级内容审核。</p></article></div>
+    </section>
+  </main>
+
+  <footer><div class="brand footer-brand"><span class="brand-mark">药</span><span><strong>药知新语</strong><small>知药 · 懂药 · 创新药</small></span></div><p>药理学全场景科创与转化服务生态平台</p><div><a href="#">关于平台</a><a href="#">用户协议</a><a href="#">隐私政策</a><a href="#">联系我们</a></div><small>© 2026 药知新语 · 原型展示版本</small></footer>
+
+  <div class="modal" id="modal" aria-hidden="true"><div class="modal-mask"></div><div class="modal-card"><button class="modal-close" aria-label="关闭">×</button><div id="modalBody"></div></div></div>
+  <div class="toast" id="toast"></div>
+  <script src="app.js"></script>
+</body>
+</html>
